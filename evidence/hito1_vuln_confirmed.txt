@@ -1,0 +1,12 @@
+
+=== HITO 1: KERNEL VULNERABLE CONFIRMADO ===
+Fecha: Sat May 16 02:22:48 UTC 2026
+Hostname: copy-fail-PaulaCevallos
+Kernel: 6.12.0
+Identidad: uid=1001(student) gid=1001(student) groups=1001(student)
+Módulos AF_ALG:
+algif_aead 12288 0 - Live 0x0000000000000000
+crypto_null 12288 1 algif_aead, Live 0x0000000000000000
+algif_aead en /proc/modules:
+algif_aead 12288 0 - Live 0x0000000000000000
+crypto_null 12288 1 algif_aead, Live 0x0000000000000000
